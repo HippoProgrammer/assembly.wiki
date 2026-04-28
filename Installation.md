@@ -1,4 +1,3 @@
-# Installation
 ## Downloading
 ### Development
 To access the latest development builds, clone the repository.
