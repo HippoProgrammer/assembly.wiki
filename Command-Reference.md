@@ -1,4 +1,3 @@
-# Command Reference
 ## Information Commands
 No restrictions.
 
