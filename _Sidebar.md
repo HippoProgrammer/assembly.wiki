@@ -1,0 +1,1 @@
+This official wiki is written by [@HippoProgrammer](https://github.com/HippoProgrammer), developer and maintainer of this repository.
