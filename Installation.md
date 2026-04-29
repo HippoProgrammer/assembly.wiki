@@ -23,6 +23,7 @@ You must provide the relevant secrets in `.conf` files within `./conf/secrets`:
   - Provide a random string in `appdb.conf`.
   - Provide a different random string in `akaridb.conf`.
   - Provide another different random string in `sudodb.conf`.
+  - Ensure there are no trailing newlines.
 
 ## Execution
 Once the correct configuration is supplied, you may run the bot.
