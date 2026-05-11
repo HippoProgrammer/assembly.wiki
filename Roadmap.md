@@ -1,3 +1,5 @@
+_All of our current planned features can be found recorded in #4._
+
 ## Phase 1 - v0.1.0 (the IFV update)
 - [x] IFV allocation and automatic queue fetching (#47)
 - [x] Automatic WA voting thread creation and voting stance tracking (#45)
