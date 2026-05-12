@@ -10,7 +10,7 @@ _All of our current planned features can be found recorded in #4._
 - [ ] Beta testing
 
 ## Phase 2 - v0.2.0 (the Automate and Format update)
-- [ ] Admin ability to approve or reject IFVs (sub-issue pending)
+- [ ] Admin ability to approve or reject IFVs (#60)
 - [ ] At vote, passed, failed announcements in voting threads (#46)
 - [ ] Automatic pinning of announced queues and pings for active queues (#52)
 - [ ] Queue updates and upvote pings (#54)
