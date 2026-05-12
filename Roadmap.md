@@ -25,3 +25,6 @@ _All of our current planned features can be found recorded in #4._
 
 ## On hold
 - [ ] Automatic links to forum (#57) - lack of API endpoints
+
+## Considering
+- [ ] Multiple servers, one instance
