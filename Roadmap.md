@@ -8,7 +8,7 @@ _All of our current planned features can be found recorded in #4._
 - [ ] Bugfixes
 - [ ] Beta testing
 
-v0.1.1 (the IFV update continued)
+### v0.1.1 (the IFV update continued)
 - [ ] Admin ability to unassign IFVs (#51)
 
 ## Phase 2 - v0.2.0 (the Automate and Format update)
