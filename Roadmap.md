@@ -7,6 +7,7 @@ _All of our current planned features can be found recorded in #4._
 - [x] Automatic links to proposal (#56)
 - [ ] Bugfixes
 - [ ] Beta testing
+
 v0.1.1 (the IFV update continued)
 - [ ] Admin ability to unassign IFVs (#51)
 
