@@ -1,6 +1,7 @@
 _All of our current planned features can be found recorded in #4._
 
-## Phase 1 - v0.1.0 (the IFV update)
+## Phase 1 (the IFV update)
+### v0.1.0
 - [x] IFV allocation and automatic queue fetching (#47)
 - [x] Automatic WA voting thread creation and voting stance tracking (#45)
 - [ ] Vote end reminders, IFV authorship reminders (#48)
@@ -8,10 +9,11 @@ _All of our current planned features can be found recorded in #4._
 - [ ] Bugfixes
 - [ ] Beta testing
 
-### v0.1.1 (the IFV update continued)
+### v0.1.1
 - [ ] Admin ability to unassign IFVs (#51)
 
-## Phase 2 - v0.2.0 (the Automate and Format update)
+## Phase 2 (the Automate and Format update)
+### v0.2.0
 - [ ] Admin ability to approve or reject IFVs (#60)
 - [ ] At vote, passed, failed announcements in voting threads (#46)
 - [ ] Automatic pinning of announced queues and pings for active queues (#52)
@@ -20,7 +22,8 @@ _All of our current planned features can be found recorded in #4._
 - [ ] Bugfixes
 - [ ] Beta testing
 
-## Phase 3 - v0.3.0 (the Publishing update)
+## Phase 3 (the Publishing update)
+### v0.3.0
 - [ ] Integration with Hive (#53)
 - [ ] Bugfixes
 - [ ] Beta testing
