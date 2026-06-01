@@ -4,10 +4,11 @@ _All of our current planned features can be found recorded in #4._
 - [x] IFV allocation and automatic queue fetching (#47)
 - [x] Automatic WA voting thread creation and voting stance tracking (#45)
 - [ ] Vote end reminders, IFV authorship reminders (#48)
-- [ ] Admin ability to unassign IFVs (#51)
 - [x] Automatic links to proposal (#56)
 - [ ] Bugfixes
 - [ ] Beta testing
+v0.1.1 (the IFV update continued)
+- [ ] Admin ability to unassign IFVs (#51)
 
 ## Phase 2 - v0.2.0 (the Automate and Format update)
 - [ ] Admin ability to approve or reject IFVs (#60)
